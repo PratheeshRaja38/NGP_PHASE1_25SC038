@@ -134,3 +134,19 @@ public class Main{
         sc.close();
     }
 }
+
+11.FIND THE LEAP YEAR
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a%4==0 && a%100!=0){
+        System.out.print(a+" is a leap yaer");
+        }
+        else{
+            System.out.print(a+" not a leap year");
+        }
+        sc.close();
+    }
+}
