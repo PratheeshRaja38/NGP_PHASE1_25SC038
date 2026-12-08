@@ -6,13 +6,35 @@ public class Main
 	}
 }
 
-2.
+2.UNIT DIGIT
 import java.util.*;
 public class Main{
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
         int a=sc.nextInt();
         System.out.println(a%10);
+        sc.close();
+    }
+}
+
+3.FLOAT INPUT VALUE FROM USER
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        float a=sc.nextFloat();
+        System.out.println(a);
+        sc.close();
+    }
+}
+
+4.FLOAT USING FORMAT SPECIFIER
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        float a=sc.nextFloat();
+        System.out.printf("%.2f", a);
         sc.close();
     }
 }
