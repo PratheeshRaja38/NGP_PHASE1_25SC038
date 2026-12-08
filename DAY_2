@@ -150,3 +150,31 @@ public class Main{
         sc.close();
     }
 }
+
+12.ELECTRICITY BILL CALCULATION
+CONSTRAINTS:
+     1 to 100 units = 10/unit
+     100 to 200 units = 15/unit
+     200 to 300 units = 20/unit
+     above 300 units = 25/unit
+     calculate bill
+
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if (a<=100){
+            System.out.println(a*10);
+        }
+        else if(a<=200){
+            System.out.println(1000+(a-100)*15);
+        }
+        else if(a<=300){
+            System.out.println(2500+(a-200)*20);
+        }
+        else{
+            System.out.println(4500+(a-300)*25);
+        }
+    }
+}
