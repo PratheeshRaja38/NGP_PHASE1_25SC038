@@ -17,7 +17,7 @@ public class Main{
     }
 }
 
-3.FLOAT INPUT VALUE FROM USER
+3.GET FLOAT INPUT VALUE FROM USER AND PRINT IT
 import java.util.*;
 public class Main{
     public static void main(String[] args){
@@ -35,6 +35,17 @@ public class Main{
         Scanner sc=new Scanner(System.in);
         float a=sc.nextFloat();
         System.out.printf("%.2f", a);
+        sc.close();
+    }
+}
+
+5.GET CHARACTER INPUT VALUE FROM USER AND PRINT IT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        char ch=sc.next().charAt(0);
+        System.out.println(ch);
         sc.close();
     }
 }
