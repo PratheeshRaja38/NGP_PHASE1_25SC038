@@ -101,3 +101,36 @@ public class Main{
         sc.close();
     }
 }
+
+9.CHECK DIVISIBLE BY 3 OR NOT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int rem =a%3;
+        if(a%3==0){
+        System.out.println("DIVISIBLE BY 3");
+        }
+        else{
+            System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS "+rem);
+        }
+        sc.close();
+    }
+}
+
+10.DIVISIBILITY BY 3 AND 5
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a%3==0){
+        System.out.print("Hi");
+        }
+        if(a%5==0){
+            System.out.print("Hello");
+        }
+        sc.close();
+    }
+}
