@@ -1,0 +1,44 @@
+1.TIME VALIDITY
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int hour=sc.nextInt();
+        int min=sc.nextInt();
+        int sec=sc.nextInt();
+        if ((hour>=0 && hour<=23) && (min>=0 && min<=59) && (sec>=0 && sec<=59)){
+            System.out.println("VALID");
+        }
+        else{
+            System.out.println("NOT VALID");
+        }
+    }
+}
+
+2.SWITCH STATEMENT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int dep=sc.nextInt();
+        switch(dep){
+            case 1:
+                System.out.println("CSE");
+                break;
+             case 2:
+                System.out.println("EEE");
+                break;
+             case 3:
+                System.out.println("CSBS");
+                break;
+             case 4:
+                System.out.println("CS");
+                break;
+             case 5:
+                System.out.println("AIDS");
+                break;
+            default:
+                System.out.println("INVALID INPUT");
+        }
+    }
+}
