@@ -158,3 +158,38 @@ public class Main {
 		System.out.println(count);
 	}
 }
+
+10.REVERSE THE GIVEN  NUMBER
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int sum=0;
+		while(a!=0) {
+			int d=a%10;
+			sum=sum*10+d;
+			a=a/10;
+		}
+		System.out.println(sum);
+	}
+}
+
+11.OCCURANCE OF A SPECIFIC NUMBER
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int b=sc.nextInt();
+		int sum=0;
+		while(a!=0) {
+			int d=a%10;
+			if(d==b){
+			    sum++;
+			}
+			a=a/10;
+		}
+		System.out.println(sum);
+	}
+}
