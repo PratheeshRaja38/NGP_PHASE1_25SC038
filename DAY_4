@@ -60,3 +60,161 @@ public class Main {
 		}
 	}
 }
+
+4.PALINDROME OR NOT
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int b=a;
+		int rev=0;
+		while(a!=0) {
+			int d=a%10;
+			rev=rev*10+d;
+			a=a/10;
+		}
+		if(b==rev) {
+			System.out.println(rev+" Palindrome");
+		}
+		else {
+			System.out.print(rev+" Not Pallindrome");
+		}
+	}
+}
+
+5.FIND AMSTRONG OR NOT
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int temp=a,c=0,sum=0;
+		while(a!=0){
+		    a=a/10;
+		    c++;
+		}
+		a=temp;
+		while(a!=0) {
+			int d=a%10;
+			sum=sum+(int)Math.pow(d,c);
+			a=a/10;
+		}
+		if(sum==temp) {
+			System.out.println("Amstrong Number");
+		}
+		else {
+			System.out.print("Not Amstrong Number");
+		}
+	}
+}
+
+6.PATTERN BASE-5
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int row,col;
+		for( row=0; row<a; row++,System.out.println()) {
+			for (col=0; col<a-row-1 ; col++ ) {
+				System.out.print(" ");
+			}
+			for(col=0; col<a; col++) {
+				System.out.print("*");
+			}
+		}
+	}
+}
+
+OUTPUT:
+5
+    *****
+   *****
+  *****
+ *****
+*****
+
+7.PATTER BASE_6
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int row,col;
+		for( row=0; row<a; row++,System.out.println()) {
+			for (col=0; col<=row-1 ; col++ ) {
+				System.out.print(" ");
+			}
+			for(col=0; col<a; col++) {
+				System.out.print("*");
+			}
+		}
+	}
+}
+
+OUTPUT:
+5
+*****
+ *****
+  *****
+   *****
+    *****
+
+8.PATTERN BASE_7
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int row,col;
+		for( row=0; row<a; row++,System.out.println()) {
+			for (col=0; col<a-row ; col++ ) {
+				System.out.print("*");
+			}
+			for(col=0; col<=row-1; col++) {
+				System.out.print(" ");
+			}
+			for(col=0;col<a-row;col++){
+			    System.out.print("*");
+			}
+		}
+	}
+}
+
+OUTPUT:
+5
+**********
+**** ****
+***  ***
+**   **
+*    *
+
+9.PATTERN BASE_8
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int row,col;
+		for( row=0; row<a; row++,System.out.println()) {
+			for (col=0; col<=row ; col++ ) {
+				System.out.print("*");
+			}
+			for(col=0; col<a-row-1; col++) {
+				System.out.print(" ");
+			}
+			for(col=0;col<=row;col++){
+			    System.out.print("*");
+			}
+		}
+	}
+}
+
+OUTPUT:
+5
+*    *
+**   **
+***  ***
+**** ****
+**********
