@@ -249,3 +249,137 @@ OUTPUT:
 ***
 **
 *
+
+11.PATTERN BASE_10
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int row,col;
+		for( row=0; row<a; row++,System.out.println()) {
+			for (col=0; col<=row ; col++ )
+				System.out.print("*");
+
+			for (col=0; col<a-row-1; col++ ) {
+				System.out.print(" ");
+			}
+			for (col=0; col<a-row-1; col++) {
+				System.out.print(" ");
+			}
+			for(col=0; col<=row; col++) {
+				System.out.print("*");
+			}
+		}
+	}
+}
+
+OUTPUT:
+5
+*        *
+**      **
+***    ***
+****  ****
+**********
+
+12.
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int row,col;
+		for( row=0; row<a-1; row++,System.out.println()) {
+			for (col=0; col<=row ; col++ )
+				System.out.print("*");
+
+			for (col=0; col<a-row-1; col++ ) {
+				System.out.print(" ");
+			}
+			for (col=0; col<a-row-1; col++) {
+				System.out.print(" ");
+			}
+			for(col=0; col<=row; col++) {
+				System.out.print("*");
+			}
+		}
+		for(row=0; row<a; row++,System.out.println()) {
+			for(col=0; col<a-row; col++) {
+				System.out.print("*");
+			}
+			for(col=0; col<=row-1; col++) {
+				System.out.print(" ");
+			}
+			for(col=0; col<=row-1; col++) {
+				System.out.print(" ");
+			}
+			for(col=0; col<a-row; col++) {
+				System.out.print("*");
+			}
+		}
+	}
+}
+
+output:
+5
+*        *
+**      **
+***    ***
+****  ****
+**********
+****  ****
+***    ***
+**      **
+*        *
+
+13.
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int row,col;
+		for(row=0; row<a; row++,System.out.println()) {
+			for(col=0; col<a-row; col++) {
+				System.out.print("*");
+			}
+			for(col=0; col<=row-1; col++) {
+				System.out.print(" ");
+			}
+			for(col=0; col<=row-1; col++) {
+				System.out.print(" ");
+			}
+			for(col=0; col<a-row; col++) {
+				System.out.print("*");
+			}
+		}
+		for( row=0; row<a; row++,System.out.println()) {
+			for (col=0; col<=row ; col++ )
+				System.out.print("*");
+
+			for (col=0; col<a-row-1; col++ ) {
+				System.out.print(" ");
+			}
+			for (col=0; col<a-row-1; col++) {
+				System.out.print(" ");
+			}
+			for(col=0; col<=row; col++) {
+				System.out.print("*");
+			}
+		}
+	}
+}
+
+
+OUTPUT:
+5
+**********
+****  ****
+***    ***
+**      **
+*        *
+*        *
+**      **
+***    ***
+****  ****
+**********
