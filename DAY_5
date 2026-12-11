@@ -290,3 +290,66 @@ class Main{
 OUTPUT:5
 5 4 2 6 1
 Avg = 6.00
+
+11.
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner (System.in);
+		int a=sc.nextInt();
+		int arr[]=new int[a];
+		for(int i=0; i<a; i++) {
+			arr[i]=sc.nextInt();
+		}
+		int s=00;
+		int e=a-1;
+		while(s<e) {
+			int temp=arr[s];
+			arr[s]=arr[e];
+			arr[e]=temp;
+			s++;
+			e--;
+		}
+		for(int i=0; i<a; i++) {
+			System.out.print(arr[i]+" ");
+		}
+	}
+}
+
+OUTPUT:
+5
+1 2 3 4 5
+5 4 3 2 1 
+
+12.SEARCHING
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner (System.in);
+		int n = sc.nextInt();
+		int arr[] = new int [n];
+		for(int i=0; i<n; i++)
+			arr[i]=sc.nextInt();
+		System.out.print("Enter element:");
+		int s=sc.nextInt();
+		boolean flag=false;
+		for(int i=0; i<n; i++) {
+			if(s==arr[i]) {
+				flag=true;
+				break;
+			}
+		}
+		if(flag) {
+			System.out.print("Element found");
+		}
+		else {
+			System.out.print("Element not found");
+		}
+	}
+}
+
+OUTPUT:
+5 
+1 2 3 4 5
+Enter element:7
+Element not found
