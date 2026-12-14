@@ -63,7 +63,7 @@ OUTPUT:
 a b c d e f g
 7
 
-5.
+5.REMOVE SPACE AND PRINT THE NO OF CHARACTER
 import java.util.*;
 class Main {
 	public static void main (String[] args) {
@@ -102,3 +102,105 @@ class Main {
 OUTPUT:
 dharshan
 2
+
+7.
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine().toLowerCase();
+		int count=0;
+		for(char ch:s.toCharArray()) {
+			if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u') {
+				count++;
+			}
+		}
+		System.out.print(count);
+	}
+}
+
+OUTPUT:
+array ARRAY
+4
+
+8.LOWER TO UPPER
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		int count=0;
+		for(char ch:s.toCharArray()) {
+		    ch=(char)(ch-32);
+		    		System.out.print(ch);
+		}
+	}
+}
+
+OUTPUT:
+aeiou
+AEIOU
+
+9.UPPER TO LOWER
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		int count=0;
+		for(char ch:s.toCharArray()) {
+		    ch=(char)(ch+32);
+		    		System.out.print(ch);
+		}
+	}
+}
+
+OUTPUT:
+AEIOU
+aeiou
+
+10.LOWER->UPPER;UPPER->LOWER;SYMBOL PRINT
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner (System.in);
+		String s = sc.nextLine();
+		for (char ch:s.toCharArray()) {
+
+			if (ch>='A'&& ch<='Z') {
+				ch=(char)(ch+32);
+				System.out.print(ch);
+			}
+			else if (ch>='a'&& ch<='z') {
+				ch=(char)(ch-32);
+				System.out.print(ch);
+			}
+			else
+				System.out.print(ch);
+		}
+	}
+}
+
+OUTPUT:
+AEIou@123
+aeiOU@123
+
+11.REVERSING THE STRING
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner (System.in);
+		String s = sc.nextLine();
+		String rev="";
+		for (char ch:s.toCharArray()) {
+		    rev=ch+rev;
+		}
+		System.out.println(rev);
+	}
+}
+
+OUTPUT:
+hello
+olleh
+
+12.
