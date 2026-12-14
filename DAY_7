@@ -305,3 +305,40 @@ OUTPUT:
 pratheesh 
 raja
 pratheesh raja
+
+17.
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner (System.in);
+		String st = sc.nextLine();
+		int s=sc.nextInt();
+		int e=sc.nextInt();
+		StringBuilder sc1=new StringBuilder(st);
+		sc1.delete(s,e);
+		System.out.print(sc1);
+	}
+}
+
+OUTPUT:
+pratheesh 
+0 2
+atheesh
+
+18.
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner (System.in);
+		String st = sc.nextLine();
+		int a=sc.nextInt();
+		StringBuilder sc1=new StringBuilder(st);
+		sc1.deleteCharAt(a);
+		System.out.print(sc1);
+	}
+}
+
+OUTPUT:
+pratheesh
+2
+prtheesh
