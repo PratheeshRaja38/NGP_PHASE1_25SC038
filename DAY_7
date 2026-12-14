@@ -288,4 +288,20 @@ OUTPUT:
 RAR
 rar IS PALINDROME
 
-16.
+16.APPEND THE STRING
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner (System.in);
+		String s = sc.nextLine();
+		String h=sc.nextLine();
+		StringBuilder sc1=new StringBuilder(s);
+		sc1.append(h);
+		System.out.print(sc1);
+	}
+}
+
+OUTPUT:
+pratheesh 
+raja
+pratheesh raja
