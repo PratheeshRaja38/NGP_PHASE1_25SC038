@@ -1,0 +1,104 @@
+1.
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		System.out.println(s);
+	}
+}
+
+OUTPUT:
+ngp cs
+ngp cs
+
+2.
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.next();
+		System.out.println(s);
+	}
+}
+
+OUTPUT:
+ngp cs
+ngp
+
+3.NO OF CHARACTER IN STRING
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		int count=0;
+		for(char ch:s.toCharArray())
+		count++;
+		System.out.print(count);
+	}
+}
+
+OUTPUT:
+raja
+4
+
+4.
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		int count=0;
+		for(char ch:s.toCharArray()) {
+			if(ch==' ') {
+				count++;
+			}
+		}
+		System.out.print(count+1);
+	}
+}
+
+OUTPUT:
+a b c d e f g
+7
+
+5.
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		int count=0;
+		for(char ch:s.toCharArray()) {
+			if(ch==' ') {
+				count++;
+			}
+		}
+		System.out.print(count+1);
+	}
+}
+
+OUTPUT:
+ a b c d e f 
+6
+
+6.FIND THE NUMBER OF VOWEL
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		int count=0;
+		for(char ch:s.toCharArray()) {
+			if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U'||ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u') {
+				count++;
+			}
+		}
+		System.out.print(count);
+	}
+}
+
+OUTPUT:
+dharshan
+2
