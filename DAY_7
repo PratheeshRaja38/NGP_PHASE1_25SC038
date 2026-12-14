@@ -204,3 +204,88 @@ hello
 olleh
 
 12.
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner (System.in);
+		String s = sc.nextLine();
+		int arr[]=new int[256];
+		for (char ch:s.toCharArray()) {
+		    arr[ch]++;
+		}
+	    for(int i=0;i<256;i++){
+	        if(arr[i]==1)
+	        System.out.print((char)(i));
+	    }
+	}
+}
+
+OUTPUT:
+BOTTLE
+BELO
+
+13.
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner (System.in);
+		String s = sc.nextLine();
+		int arr[]=new int[256];
+		for (char ch:s.toCharArray()) {
+		    arr[ch]++;
+		}
+	    for(int i=0;i<256;i++){
+	        if(arr[i]>1)
+	        System.out.print((char)(i));
+	    }
+	}
+}
+
+OUTPUT:
+PRATHEESH 
+EH
+
+14.FREQUENCE OF CHARACTER IN STRING
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner (System.in);
+		String s = sc.nextLine();
+		int arr[]=new int[256];
+		for (char ch:s.toCharArray()) {
+			arr[ch]++;
+		}
+		for(int i=0; i<256; i++) {
+			if(arr[i]>0) {
+				System.out.print((char)(i)+""+arr[i]);
+			}
+		}
+	}
+}
+
+OUTPUT:
+aaabbbbc
+a3b4c1
+
+15.
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner (System.in);
+		String s = sc.nextLine().toLowerCase();
+		String rev="";
+		for (char ch:s.toCharArray()) {
+		    rev=ch+rev;
+		}
+		if(s.equals(rev))
+		System.out.print(rev+" IS PALINDROME");
+		else
+		System.out.print(rev+" NOT PALINDROME");
+	}
+}
+
+OUTPUT:
+RAR
+RAR IS PALINDROME
+
+16.
