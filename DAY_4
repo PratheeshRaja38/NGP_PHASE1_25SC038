@@ -15,7 +15,7 @@ public class Main {
 		System.out.println(sum);
 	}
 }
-
+ 
 2.TO CHECK PRIME NUMBER OR NOT
 import java.util.*;
 public class Main {
