@@ -66,7 +66,7 @@ public class Main
 
 OUTPUT:
 
-4.
+4.AREA OF RECTANGLE USING CONSTRUCTOR
 import java.util.*;
 public class Main
 {
@@ -88,3 +88,49 @@ public class Main
 OUTPUT:
 3 5
 Area of the rectangle:15
+
+5.SIMPLE INTEREST
+import java.util.*;
+public class Main
+{
+    int principle,time,rate;
+    Main(int p,int r,int t){
+        this.principle=p;
+        this.rate=r;
+        this.time=t;
+           System.out.print("Simple Interest: "+(p*r*t)/100);
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int p=sc.nextInt();
+	    int r=sc.nextInt();
+	    int t=sc.nextInt();
+	    Main obj=new Main(p,r,t);
+	}
+}
+
+OUTPUT:
+10000 5 2
+Simple Interest: 1000
+
+6.SQUARE AND CUBE USING CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+    int number;
+    Main(int n){
+        this.number=n;
+           System.out.println("Square: "+(int)Math.pow(n,2));
+           System.out.println("Cube: "+(int)Math.pow(n,3));
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+	    Main obj=new Main(n);
+	}
+}
+
+OUTPUT:
+5
+Square: 25
+Cube: 125
