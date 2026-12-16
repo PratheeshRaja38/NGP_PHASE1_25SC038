@@ -16,7 +16,7 @@ class Main {
 		System.out.print(tar);
 	}
 }
-
+ 
 OUTPUT:
 5
 2 3 4 5
