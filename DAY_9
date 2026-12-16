@@ -1,0 +1,90 @@
+1.DEFAULT CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+    int rollno;
+    String name;
+    Main(){
+		System.out.println(rollno+" "+name);
+    }
+	public static void main(String[] args) {
+	    Main obj=new Main();
+	}
+}
+
+OUTPUT:
+O null
+
+2.PARAMETERIZED CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+    int rollno;
+    String name;
+    Main(int r,String n){
+        this.rollno=r;
+        this.name=n;
+		System.out.println(rollno+" "+name);
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int r=sc.nextInt();
+	    String n=sc.nextLine();
+	    Main obj=new Main(r,n);
+	}
+}
+
+OUTPUT:
+38 raja
+38  raja
+
+3.
+import java.util.*;
+public class Main
+{
+    int rollno;
+    String name;
+    Main(int r,String n){
+        this.rollno=r;
+        this.name=n;
+    }
+    Main(Main obj1){
+        obj1.rollno=28;
+        obj1.name="raja";
+    }
+    void display(){
+        System.out.print(rollno+" "+name);
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int r=sc.nextInt();
+	    String n=sc.nextLine();
+	    Main obj=new Main(r,n);
+	    Main obj1=new Main();
+	}
+}
+
+OUTPUT:
+
+4.
+import java.util.*;
+public class Main
+{
+    int length;
+    int breadth;
+    Main(int l,int b){
+        this.length=l;
+        this.breadth=b;
+		System.out.println("Area of the rectangle:"+length*breadth);
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int l=sc.nextInt();
+	    int b=sc.nextInt();
+	    Main obj=new Main(l,b);
+	}
+}
+
+OUTPUT:
+3 5
+Area of the rectangle:15
