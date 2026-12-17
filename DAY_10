@@ -287,3 +287,76 @@ Main.java:6: error: cannot inherit from final grandfather
 class father extends grandfather {
                      ^
 1 error
+
+8. FINAL CLASS 
+
+cannot be inherited
+
+final class Grandfather{
+    void gen1(){
+        System.out.print(" Silver ");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.print(" Gold ");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Father obj2 = new Father();
+        obj2.gen1();
+        obj2.gen2();
+    }
+} 
+Main.java:6: error: cannot inherit from final Grandfather
+class Father extends Grandfather{
+                     ^
+1 error
+
+
+
+9. FINAL METHOD 
+
+method cannot be overriden by child class
+
+class Grandfather{
+    final void gen1(){
+        System.out.print(" Silver ");
+    }
+}
+class Father extends Grandfather{
+    void gen1(){
+        System.out.print(" Gold ");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Father obj2 = new Father();
+        obj2.gen1();
+    }
+} 
+
+Main.java:7: error: gen1() in Father cannot override gen1() in Grandfather
+    void gen1(){
+         ^
+  overridden method is final
+1 error
+
+10. FINAL VARIABLE 
+
+cannot change the value of the variable
+
+class Main{
+    public static void main (String[] args) {
+        final int a =10;
+        
+        a = a+10;
+        System.out.print(a);
+    }
+}
+
+Main.java:6: error: cannot assign a value to final variable a
+        a = a+10;
+        ^
+1 error
