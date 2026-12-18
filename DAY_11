@@ -1,0 +1,236 @@
+1.//DIFFERENT NUMBER OF PARAMETERS
+import java.util.*;
+class Main{
+    void add(int a,int b){
+        System.out.println(a+b);
+    }
+    void add(int a,int b,int c){
+        System.out.println(a+b+c);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        int c=sc.nextInt();
+        Main obj=new Main();
+        obj.add(a,b);
+        obj.add(a,b,c);
+    }
+}
+
+OUTPUT:
+10 10 10
+20
+30
+
+2.METHOD OVERLOADING(DIFFERENT TYPES OF PARAMETERS)
+import java.util.*;
+class Main{
+    void add(int a,float b){
+        System.out.println(a+" "+b);
+    }
+    void add(double c,char d){
+        System.out.println(c+" "+d);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        float b=sc.nextFloat();
+        double c=sc.nextDouble();
+        char d=sc.next().charAt(0);
+        Main obj=new Main();
+        obj.add(a,b);
+        obj.add(c,d);
+    }
+}
+
+OUTPUT:
+10
+10.6
+10.00
+p
+10 10.6
+10.0 p
+
+3.METHOD OVERLOADING(ORDER OF PARAMETERS)
+import java.util.*;
+class Main{
+    void add(int a,char b){
+        System.out.println(a+" "+b);
+    }
+    void add(char a,int b){
+        System.out.println(a+" "+b);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        char b=sc.next().charAt(0);
+        Main obj=new Main();
+        obj.add(a,b);
+        obj.add(b,a);
+    }
+}
+
+OUTPUT:
+12
+u
+12 u
+u 12
+
+4.You are asked to develop a Java application using the concept of Method Overloading.
+
+Create a class named Student with the following details:
+
+Student Information:
+- Student Name
+- Register Number
+- Subject Marks
+Requirements
+1. Create a class named Student.
+2. Declare the following instance variables:
+   - String studentName
+   - int registerNumber
+3. Create a constructor to initialize the student name and register number using user input.
+4. Create three overloaded methods with the same method name calculateTotal().
+Method	Description
+calculateTotal(int m1, int m2)	Calculate total of 2 subjects
+calculateTotal(int m1, int m2, int m3)	Calculate total of 3 subjects
+calculateTotal(int m1, int m2, int m3, int m4)	Calculate total of 4 subjects
+5. Get the number of subjects from the user.
+6. Based on the number of subjects, call the appropriate overloaded method.
+7. Display the student details and total marks.
+
+import java.util.*;
+class student {
+	String name;
+	int rnum;
+	int marks;
+	student(String a,int b) {
+		this.name =a;
+		this.rnum =b;
+	}
+	void calculateTotal(int m1,int m2) {
+		marks = m1+m2;
+		System.out.println("------Student Details------");
+		System.out.println("Student Name:"+name);
+		System.out.println("Register Number:"+rnum);
+		System.out.println("Total marks:"+marks);
+	}
+	void calculateTotal(int m1,int m2,int m3) {
+		marks = m1+m2+m3;
+		System.out.println("------Student Details------");
+		System.out.println("Student Name:"+name);
+		System.out.println("Register Number:"+rnum);
+		System.out.println("Total marks:"+marks);
+	}
+	void calculateTotal(int m1,int m2,int m3,int m4) {
+		marks = m1+m2+m3+m4;
+		System.out.println("------Student Details------");
+		System.out.println("Student Name:"+name);
+		System.out.println("Register Number:"+rnum);
+		System.out.println("Total marks:"+marks);
+	}
+}
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter the Student Name:");
+		String a = sc.nextLine();
+		System.out.print("Enter the Register Number:");
+		int b = sc.nextInt();
+		System.out.print("Enter the Number of Subjects:");
+		int n =sc.nextInt();
+		student obj =new student(a,b);
+		int m1,m2,m3,m4;
+		switch(n) {
+		case 2:
+			System.out.print("Enter the Mark1:");
+			m1 = sc.nextInt();
+			System.out.print("Enter the Mark2:");
+			m2 = sc.nextInt();
+			obj.calculateTotal(m1,m2);
+			break;
+		case 3:
+			System.out.print("Enter the Mark1:");
+			m1 = sc.nextInt();
+			System.out.print("Enter the Mark2:");
+			m2 = sc.nextInt();
+			System.out.print("Enter the Mark3:");
+			m3 = sc.nextInt();
+			obj.calculateTotal(m1,m2,m3);
+			break;
+		case 4:
+			System.out.print("Enter the Mark1:");
+			m1 = sc.nextInt();
+			System.out.print("Enter the Mark2:");
+			m2 = sc.nextInt();
+			System.out.print("Enter the Mark3:");
+			m3 = sc.nextInt();
+			System.out.print("Enter the Mark3:");
+			m4 = sc.nextInt();
+			obj.calculateTotal(m1,m2,m3,m4);
+			break;
+		}
+	}
+}
+
+OUTPUT:
+Enter the Student Name:Pratheesh Raja S
+Enter the Register Number:38
+Enter the Number of Subjects:2
+Enter the Mark1:45
+Enter the Mark2:50
+------Student Details------
+Student Name:Pratheesh Raja S
+Register Number:38
+Total marks:95
+
+5.METHOD OVERRIDING
+class Payment{
+    void pay(){
+        System.out.println("Payment should be processed by bank");
+    }
+}
+class Gpay extends Payment{
+    void pay(){
+        System.out.println("Pin is required");
+    }
+}
+class creditcard extends Payment{
+    void pay(){
+        System.out.println("Number and expiry date is required");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Payment obj1 = new Gpay();
+        Payment obj2 = new creditcard();
+        
+        obj1.pay();
+        obj2.pay();
+    }
+}
+
+OUTPUT:
+Pin is required
+Number and expiry date is required
+
+6.A software development company is developing a Shape Area Calculation System for an educational application. The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
+
+To ensure code reusability and achieve runtime polymorphism, the company decides to implement the application using Java Object-Oriented Programming concepts.
+
+Develop a Java program by fulfilling the following requirements:
+
+1. Create a parent class named Shape with a constructor to initialize the application and a method named calculateArea().
+
+2. Create three child classes named Circle, Rectangle, and Triangle that inherit the Shape class.
+
+3. Implement method overriding by overriding the calculateArea() method in all three child classes using their respective area formulas.
+
+4. Use parameterized constructors in the child classes to initialize the dimensions of each shape.
+
+5. Get the required dimensions (radius, length, breadth, base, and height) from the user using the Scanner class.
+
+6. Create objects for all three child classes and pass the user-entered values through their constructors.
+
+7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
