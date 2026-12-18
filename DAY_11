@@ -300,3 +300,30 @@ Enter height: 5
 Area of circle: 3.1415
 Area of rectangle: 6
 Area of triangle: 10.0
+
+7.
+abstract class Vehicle{
+    abstract void start();
+}
+class Car extends Vehicle{
+    void start(){
+        System.out.println("Car starts using a key");
+    }
+}
+class Bike extends Vehicle{
+    void start(){
+        System.out.println("Bike starts using selfstart");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Car obj1 = new Car();
+        obj1.start();
+        Bike obj2 = new Bike();
+        obj2.start();
+    }
+}
+
+OUTPUT:
+Car starts using a key
+Bike starts using selfstart
