@@ -289,3 +289,14 @@ class Main{
         t.calculatearea();
     }
 }                            
+
+OUTPUT:
+Enter radius: 1
+Enter length: 2
+Enter breadth: 3
+Enter base: 4
+Enter height: 5
+----------AREA---------
+Area of circle: 3.1415
+Area of rectangle: 6
+Area of triangle: 10.0
