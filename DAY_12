@@ -1,0 +1,361 @@
+ARRAYLIST
+1. CREATING ARRAYLIST 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj = new ArrayList();
+        obj.add(10);
+        obj.add(11);
+        obj.add(3.5);
+        obj.add("Hello");
+        obj.add('a');
+        
+        System.out.print(obj);
+    }
+}
+OUTPUT:
+[10, 11, 3.5, Hello, a]
+
+2. GENERIC DATATYPE IN ARRAYLIST
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.print(obj);
+    }
+}
+OUTPUT:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+
+3. INSERT AT POSITION AND GET METHOD 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.add(1,80);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+    }
+}
+OUTPUT:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 80, 20, 30, 40, 50]
+30
+
+4. REPLACING ELEMENTS (set() method)
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.set(1,80);
+        System.out.println(obj);
+
+    }
+}
+OUTPUT:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 80, 30, 40, 50]
+
+5. REMOVING ELEMENTS USING INDEX (remove() method )
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.remove(1);
+        System.out.println(obj);
+
+    }
+}
+OUTPUT:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 30, 40, 50]
+
+6. REMOVNG ELEMENTS USING VALUES(remove() method)
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(40));
+        System.out.println(obj);
+
+    }
+}
+OUTPUT:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 20, 30, 50]
+
+7. SIZE OF ARRAYLIST (size() method)
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+       
+        System.out.println(obj.size());
+
+    }
+}
+OUTPUT:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+5
+8. CHECK WHETEHER A VALUE IS PRESENT IN ARRAYLIST (contains() method)
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+       
+        System.out.println(obj.contains(50));
+
+    }
+}
+OUTPUT:
+ 5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+true
+9. REMOVING ALL ELEMENTS AND CHECKING WHETHER LIST IS EMPTY (clear() & isEmpty())
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        obj.clear();        
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+
+    }
+}
+OUTPUT:
+     5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[]
+true
+10.DISPLAY FIRST AND LOST INDEX:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Number> obj = new ArrayList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+        System.out.println(obj.indexOf(20));
+        System.out.println(obj.lastIndexOf(20));
+
+    }
+}
+
+11.LINKEDLIST ARRAY:
+ import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        LinkedList<Number> obj = new LinkedList<Number>();
+        int i,n;
+        n = sc.nextInt();
+        for (i = 0; i<n; i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println("List:"+obj);
+        obj.addFirst(1);
+        System.out.println("Add element at first:"+obj);
+        obj.addLast(3);
+        System.out.println("Add element at Last:"+obj);
+        System.out.println("Get first index value:"+obj.get(1));
+        System.out.println("Get the first element:"+obj.getFirst());
+        System.out.println("Get the last element:"+obj.getLast());
+        obj.set(1,100);
+        System.out.println("Replace the index value:"+obj);
+        obj.remove(4);
+        System.out.println("Remove the index value:"+obj);
+        obj.removeFirst();
+        System.out.println("Remove first element:"+obj);
+        obj.removeLast();
+        System.out.println("Remove the last element:"+obj);
+        System.out.println("Check element is present or not:"+obj.contains(100));
+        System.out.println("Check the size:"+obj.size());
+    }
+}
+OUTPUT:
+ 5
+ 10 20 30 40 50
+List:[10, 20, 30, 40, 50]
+Add element at first:[1, 10, 20, 30, 40, 50]
+Add element at Last:[1, 10, 20, 30, 40, 50, 3]
+Get first index value:10
+Get the first element:1
+Get the last element:3
+Replace the index value:[1, 100, 20, 30, 40, 50, 3]
+Remove the index value:[1, 100, 20, 30, 50, 3]
+Remove first element:[100, 20, 30, 50, 3]
+Remove the last element:[100, 20, 30, 50]
+Check element is present or not:true
+Check the size:4
+
+12.1. push() 
+Adds an element to the top of the stack. 
+Stack<Integer> st = new Stack<>(); 
+st.push(10); 
+st.push(20); 
+st.push(30); 
+Output 
+[10, 20, 30] 
+2. pop() 
+Removes and returns the top element. 
+st.pop(); 
+Output 
+30 
+Stack becomes 
+[10, 20] 
+3. peek() 
+Returns the top element without removing it. 
+st.peek(); 
+Output 
+20 
+4. empty() 
+Checks whether the stack is empty. 
+st.empty(); 
+Output 
+false 
+5. search() 
+Returns the position of an element from the top (1-based). 
+st.search(10); 
+Output 
+2 
+6. add() 
+Adds an element to the end (inherited from Vector). 
+st.add(40); 
+Output 
+[10, 20, 40] 
+7. get() 
+Returns the element at the specified index. 
+st.get(1); 
+Output 
+20 
+8. set() 
+Updates an element. 
+st.set(1, 100); 
+Output 
+[10, 100, 40] 
+9. contains() 
+Checks whether an element exists. 
+st.contains(100); 
+Output 
+true 
+10. remove(int index) 
+Removes an element using its index. 
+st.remove(1); 
+Output 
+[10, 40] 
+11. remove(Object o) 
+Removes the specified element. 
+st.remove(Integer.valueOf(40)); 
+Output 
+[10] 
+12. clear() 
+Removes all elements. 
+st.clear(); 
+Output 
+[] 
+13. size() 
+Returns the number of elements. 
+st.size(); 
+Output 
+3 
+14. isEmpty() 
+Checks whether the stack is empty. 
+st.isEmpty(); 
+Output 
+true 
+15. firstElement() 
+Returns the bottom (first) element
+
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		Stack<Integer> obj = new Stack<Integer>();
+		obj.push(10);
+		obj.push(20);
+		obj.push(30);
+		System.out.println(obj);
+	}
+}
+
+OUTPUT:
+[10, 20, 30]
