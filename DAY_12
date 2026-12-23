@@ -359,3 +359,54 @@ class Main {
 
 OUTPUT:
 [10, 20, 30]
+
+VECTOR:
+1. add() – Adds an element to the end of the vector.
+
+2. add(index, value) – Inserts an element at the specified index.
+
+3. get() – Returns the element at the specified index.
+
+4. set() – Updates an element at the specified index.
+
+5. remove(int index) – Removes an element using its index.
+
+6. remove(Object o) – Removes the specified element.
+
+7. size() – Returns the number of elements.
+
+8. contains() – Checks whether an element exists.
+
+9. isEmpty() – Checks whether the vector is empty.
+
+10. clear() – Removes all elements.
+
+11. indexOf() – Returns the first index of the specified element.
+
+12. lastIndexOf() – Returns the last index of the specified element.
+
+13. firstElement() – Returns the first element.
+
+14. lastElement() – Returns the last element.
+
+15. elementAt() – Returns the element at the specified index.
+
+16. capacity() – Returns the current capacity of the vector.
+
+17. ensureCapacity() – Ensures the minimum capacity of the vector.
+
+18. trimToSize() – Reduces capacity to match the current size.
+
+19. addElement() – Adds an element to the end of the vector.
+
+20. removeElement() – Removes the specified element.
+
+21. removeAllElements() – Removes all elements from the vector.
+
+22. insertElementAt() – Inserts an element at the specified index.
+
+23. setElementAt() – Updates an element at the specified index.
+
+24. removeElementAt() – Removes an element at the specified index.
+
+25. copyInto() – Copies vector elements into an array.
