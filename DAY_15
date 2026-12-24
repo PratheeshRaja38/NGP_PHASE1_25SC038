@@ -137,3 +137,28 @@ OUTPUT:
 5
 1 2 0 0 0
 Maximum consecutive zeroes: 3
+
+6.REVERSE THE STRING
+import java.util.*;
+class Main{
+    static void reverse(char[] arr,int s,int e){
+        if(s>=e)
+        return ;
+        char temp=arr[s];
+        arr[s]=arr[e];
+        arr[e]=temp;
+        reverse(arr,s+1,e-1);
+    } 
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String n = sc.nextLine();
+        char arr[]=n.toCharArray();
+        int e=arr.length-1;
+        reverse(arr,0,e);
+        System.out.print("Reverse the String: "+new String(arr));
+    }
+}
+
+OUTPUT:
+123456789
+Reverse the String: 987654321
