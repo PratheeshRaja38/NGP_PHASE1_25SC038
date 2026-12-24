@@ -1,0 +1,107 @@
+1.SUM OF THE ARRAY
+import java.util.*;
+class Main{
+    static int sum(int arr[],int n){
+        if(n==0){
+        return 0;
+        }
+        return arr[n-1]+sum(arr,n-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+        }
+        System.out.print(sum(arr,n));
+    }
+}
+
+OUTPUT:
+5
+10 20 30 40 50
+150
+
+2.MAX NUM
+import java.util.*;
+class Main{
+    static int MAX(int arr[],int n){
+        if(n==0){
+        return 0;
+        }
+        int max=0;
+        for(int i=0;i<n;i++)
+        if(arr[i]>max)
+        max=arr[i];
+        return max++;
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+        }
+        System.out.print("Max Number in an Array: "+MAX(arr,n));
+    }
+}
+
+OUTPUT:
+5
+1 2 3 4 5 
+Max Number in an Array: 5
+
+3.MAX NUMBER IN AN ARRAY
+import java.util.*;
+class Main {
+	static int MAX(int arr[],int n) {
+		if(n==1)
+			return arr[0];
+		int res=MAX(arr,n-1);
+		if(arr[n-1]>res)
+			return arr[n-1];
+			return res;
+	}
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		for(int i=0; i<n; i++) {
+			arr[i]=sc.nextInt();
+		}
+		System.out.print("Max Number in an Array: "+MAX(arr,n));
+	}
+}
+
+OUTPUT:
+5
+10 20 30 40 50
+Max Number in an Array: 50
+
+4.MIN NUMBER IN AN ARRAY
+import java.util.*;
+class Main {
+	static int MIN(int arr[],int n) {
+		if(n==1)
+			return arr[0];
+		int res=MIN(arr,n-1);
+		if(arr[n-1]<res)
+			return arr[n-1];
+			return res;
+	}
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		for(int i=0; i<n; i++) {
+			arr[i]=sc.nextInt();
+		}
+		System.out.print("Min Number in an Array: "+MIN(arr,n));
+	}
+}
+
+OUTPUT:
+5
+10 20 40 5 37
+Min Number in an Array: 5
