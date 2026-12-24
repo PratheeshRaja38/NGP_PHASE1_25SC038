@@ -105,3 +105,35 @@ OUTPUT:
 5
 10 20 40 5 37
 Min Number in an Array: 5
+
+5.MAX CONSECUTIVE ZEROES
+import java.util.*;
+class Main{
+    static int mcz(int arr[], int n, int m, int fm){
+        if (n == arr.length) 
+        return fm;
+        if (arr[n] == 0) 
+        m++;
+        else{
+            if (m>fm) 
+            fm = m;
+            m =0;
+        }
+        if (m>fm) 
+        fm =m;
+        return mcz(arr,n+1,m,fm);
+    } 
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]= new int[n];
+        for (int i=0; i<n; i++) 
+        arr[i] = sc.nextInt();
+        System.out.println("Maximum consecutive zeroes: " + mcz(arr,0,0,0));
+    }
+}
+
+OUTPUT:
+5
+1 2 0 0 0
+Maximum consecutive zeroes: 3
