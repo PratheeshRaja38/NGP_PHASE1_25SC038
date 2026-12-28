@@ -593,3 +593,57 @@ OUTPUT:
 10 20 30 10 40
 10
 2
+
+11.CIRCULAR LINKED LIST
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+            tail.next=head;
+        }
+    }
+    void display(){
+        if(head==null){
+            System.out.println("linked list is empty");
+            return;
+        }
+        else{
+            tail=head;
+            do {
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }while(tail!=head);
+        }
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}
+
+
+OUTPUT:
+1 2 3 4 5 -1
+1 2 3 4 5 
