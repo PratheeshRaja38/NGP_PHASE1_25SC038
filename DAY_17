@@ -410,3 +410,110 @@ OUTPUT:
 1 2 3 4 5 
 Enter postion and data to insert: 3 8
 1 2 8 3 4 5
+
+-----------------------------
+CIRCULAR LINKED LIST (DOUBLY)
+-----------------------------
+
+1.INSERTION AT POSITION
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int data){
+        this.data = data;
+        next = null;
+        prev = null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int data){
+        Node n = new Node(data);
+        if (head == null){
+            head = n;
+            tail = n;
+            return;
+        }
+        tail.next = n;
+        n.prev = tail;
+        tail = n;
+        tail.next = head;
+        head.prev = tail;
+    }
+    void iap(int data,int pos){
+        if(pos<1){
+            System.out.println("Position invalid");
+            return;
+        }
+        Node n = new Node(data);
+        if (pos == 1){
+            n.next = head;
+            n.prev = head.prev;
+            head = n;
+            tail.next = head;
+            head.prev = tail;
+            return;
+        }
+        Node temp = head;
+        int i = 1;
+        do{
+            if (temp == null){
+                System.out.println("Positon invalid");
+                return;
+            }
+            temp = temp.next;
+            i++;
+        }while (temp!=head && i<pos-1);
+        if (temp == head){
+            System.out.println("Position invalid");
+            return;
+        }
+        if (temp.next == head){
+            n.next = head;
+            n.prev = head.prev;
+            head = n;
+            tail.next = head;
+            head.prev = tail;
+            return;
+        }
+        n.next = temp.next;
+        n.prev = temp;
+        temp.next.prev = n;
+        temp.next = n;
+        
+    }
+    void display(){
+        if (head == null){
+            System.out.println("Linked list is empty. ");
+            return;
+        }
+        Node temp = head;
+        do{
+            System.out.print( temp.data+" ");
+            temp = temp.next;
+        }while(temp!=head);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while (d!=-1){
+            m.insert(d);
+            d= sc.nextInt();
+        }
+        m.display();
+        System.out.print("\nEnter position and data to insert: ");
+        int pos = sc.nextInt();
+        d = sc.nextInt();
+        
+        m.iap(d,pos);
+        m.display();
+    }
+}
+
+OUTPUT:
+1 2 4 5 -1
+1 2 4 5 
+Enter position and data to insert: 2 5
+1 2 5 4 5
