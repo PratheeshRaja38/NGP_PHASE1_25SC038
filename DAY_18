@@ -1,90 +1,277 @@
-1.Stack 
 import java.util.*;
 class Stack{
     int n;
     int arr[];
     int top;
     Stack(int size){
-        this.n=size;
-        arr=new int[size];
-        this.top=-1;
+        this.n = size;
+        arr = new int[size];
+        this.top = -1;
     }
-    void push(int d){
+    void push(int d)
+    {
         if(top==n-1){
-            System.out.println("Stack overflow");
-            return ;
+            System.out.println("stack overflow");
+            return;
         }
-        arr[++top]=d;
+        arr[++top] = d;
         System.out.println(arr[top]+" ");
     }
-    void pop(){
+    void pop()
+    {
+        
         if(top==-1){
-            System.out.println("Stack underflow");
+            System.out.println("stack underflow");
             return;
         }
         System.out.println(arr[top]+" ");
         top--;
     }
-    void peek(){
+    void peek()
+    {
         if(top==-1){
-            System.out.println("Stack underflow");
-            return ;
-        }
-        System.out.println(arr[top]+" ");
-    }
-    void display(){
-        if(top==-1){
-            System.out.println("Stack underflow");
+            System.out.println("stack underflow");
             return;
         }
-        for(int i=top;i>=0;i--)
-        System.out.print(arr[i]+" ");
-        System.out.println();
+        System.out.print(arr[top]+" ");
     }
-}
-class Main{
-    public static void main (String[] args) {
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Enter stack size: ");
-        int n = sc.nextInt();
-        Stack s = new Stack(n);
-        boolean flag = true;
-        while(flag){
-            System.out.println("1.push");
-            System.out.println("2.pop");
-            System.out.println("3.peek");
-            System.out.println("4.display");
-            System.out.println("5.exit");
-            System.out.print("Enter choice: ");
-            int ch = sc.nextInt();
-            switch(ch){
-                case 1:
-                    System.out.println("Enter element: ");
-                    s.push(sc.nextInt());
-                    break;
-                case 2:
-                    s.pop();
-                    break;
-                case 3: 
-                    s.peek();
-                    break;
-                case 4:
-                    s.display();
-                    break;
-                case 5: 
-                    flag = false;
-                    break;
-                default:
-                    System.out.println("Invalid choice");
-                    break;
-            }
-            
+    void display()
+    {
+       if(top==-1){
+            System.out.println("stack underflow");
+            return;
+        }
+        for(int i =top;i>=0;i--){
+            System.out.println(arr[top]+" ");
         }
     }
-    
 }
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int size = sc.nextInt();
+		Stack s = new Stack(size);
+		while(true){
+		    System.out.println("1.PUSH");
+		    System.out.println("2.POP");
+		    System.out.println("3.PEEK");
+		    System.out.println("4.DISPLAY");
+		    System.out.println("5.EXIT");
+		    int n = sc.nextInt();
+		    switch(n){
+		        case 1:
+		            System.out.println("Enter the Elemnt to push");
+		            int d = sc.nextInt();
+		            s.push(d);
+		            break;
+		        case 2:
+		            s.pop();
+		            break;
+		        case 3:
+		            s.peek();
+		            break;
+		        case 4:
+		            s.display();
+		            break;
+		        case 5:
+		            return;
+		       default:
+		            System.out.println("Invalid choice");
+		    }
+		}
+	}
+}
+OP:
+5
+1.PUSH
+2.POP
+3.PEEK
+4.DISPLAY
+5.EXIT
+1
+Enter the Elemnt to push
+99
+99 
+1.PUSH
+2.POP
+3.PEEK
+4.DISPLAY
+5.EXIT
+2
+99 
+1.PUSH
+2.POP
+3.PEEK
+4.DISPLAY
+5.EXIT
+3
+stack underflow
+1.PUSH
+2.POP
+3.PEEK
+4.DISPLAY
+5.EXIT
+4
+stack underflow
+1.PUSH
+2.POP
+3.PEEK
+4.DISPLAY
+5.EXIT
+5
 
-2.
+2.STACK USING LINKED LIST
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+    }
+}
+class Stack{
+    private Node top;
+    Stack(){
+        this.top = null;
+    }
+    void push(int d)
+    {
+        Node n = new Node(d);
+        n.next = top;
+        top = n;
+        System.out.print(top.data);
+    }
+    void pop()
+    {
+        
+        if(top==null){
+            System.out.println("stack underflow");
+            System.out.println();
+            return;
+        }
+        System.out.println(top.data+" ");
+        top = top.next;
+    }
+    void peek()
+    {
+        if(top==null){
+            System.out.println("stack underflow");
+            System.out.println();
+            return;
+        }
+        System.out.print(top.data+" ");
+    }
+    void display()
+    {
+       if(top==null){
+            System.out.println("stack underflow");
+            System.out.println();
+            return;
+        }
+        Node tail = top;
+        while(tail !=null){
+            System.out.print(tail.data+" ");
+            System.out.println();
+            tail = tail.next;
+        }
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		Stack s = new Stack();
+		while(true){
+		    System.out.println("1.PUSH");
+		    System.out.println("2.POP");
+		    System.out.println("3.PEEK");
+		    System.out.println("4.DISPLAY");
+		    System.out.println("5.EXIT");
+		    int n = sc.nextInt();
+		    switch(n){
+		        case 1:
+		            System.out.println("Enter the Elemnt to push");
+		            int d = sc.nextInt();
+		            s.push(d);
+		            break;
+		        case 2:
+		            s.pop();
+		            break;
+		        case 3:
+		            s.peek();
+		            break;
+		        case 4:
+		            s.display();
+		            break;
+		        case 5:
+		            return;
+		       default:
+		            System.out.println("Invalid choice");
+		    }
+		}
+	}
+}
+OP:
+1.PUSH
+2.POP
+3.PEEK
+4.DISPLAY
+5.EXIT
+1
+Enter the Elemnt to push
+1
+11.PUSH
+2.POP
+3.PEEK
+4.DISPLAY
+5.EXIT
+1
+Enter the Elemnt to push
+2
+21.PUSH
+2.POP
+3.PEEK
+4.DISPLAY
+5.EXIT
+1
+Enter the Elemnt to push
+3
+31.PUSH
+2.POP
+3.PEEK
+4.DISPLAY
+5.EXIT
+4
+3 
+2 
+1 
+1.PUSH
+2.POP
+3.PEEK
+4.DISPLAY
+5.EXIT
+2
+3 
+1.PUSH
+2.POP
+3.PEEK
+4.DISPLAY
+5.EXIT
+4
+2 
+1 
+1.PUSH
+2.POP
+3.PEEK
+4.DISPLAY
+5.EXIT
+5
+
+3.STACK 
+
 import java.util.*;
 class  Main{
     static char arr[];
@@ -108,21 +295,23 @@ class  Main{
         boolean valid = true;
         for(int i =0;i<str.length();i++){
             char ch = str.charAt(i);
-            if(ch=='('||ch=='['||ch=='{'){
+            if(ch=='('||ch=='['||ch=='{')
             push(ch);
-            }else if(ch==')'||ch==']'||ch=='}'){
+            else if(ch==')'||ch==']'||ch=='}'){
                 if(isEmpty()){
                     valid = false;
                     break;
                 }
                 char t = pop();
-                if((ch ==')'&& t!='(')||(ch ==']'&& t!='[')||(ch =='}'&& t!='{')){
+                if((t == '(' && ch != ')') || (t == '[' && ch != ']') || (t == '{' && ch != '}'))
+{
                     valid = false;
                     break;
                 }
+                
             }
         }
-                if(!isEmpty()){
+        if(!isEmpty()){
                     valid = false;
                 }
         if(valid)
@@ -131,3 +320,8 @@ class  Main{
         System.out.println("Not Valid");
     }
 }
+OP:
+(){()}
+Valid
+({}[]  
+Not Valid
